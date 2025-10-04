@@ -1,0 +1,51 @@
+{
+  "name": "grievance-cell-system",
+  "version": "1.0.0",
+  "description": "A modern, production-ready centralized grievance management system for academic institutions",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm run install-backend && npm run install-frontend",
+    "install-backend": "cd backend && npm install",
+    "install-frontend": "cd frontend && npm install",
+    "dev": "concurrently \"npm run dev-backend\" \"npm run dev-frontend\"",
+    "dev-backend": "cd backend && npm run dev",
+    "dev-frontend": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "test": "concurrently \"npm run test-backend\" \"npm run test-frontend\"",
+    "test-backend": "cd backend && npm test",
+    "test-frontend": "cd frontend && npm test",
+    "setup": "npm run install-all && npm run setup-env",
+    "setup-env": "echo 'Please configure your .env files in both backend and frontend directories'",
+    "deploy": "npm run build && npm run start"
+  },
+  "keywords": [
+    "grievance",
+    "management",
+    "academic",
+    "institution",
+    "react",
+    "nodejs",
+    "mongodb",
+    "real-time",
+    "notifications",
+    "escalation"
+  ],
+  "author": "Grievance Cell Development Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.1"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/grievance-cell-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-org/grievance-cell-system/issues"
+  },
+  "homepage": "https://github.com/your-org/grievance-cell-system#readme"
+}
