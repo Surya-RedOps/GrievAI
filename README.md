@@ -375,19 +375,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 🆘 Support
 
 For support and questions:
-- 📧 Email: support@grievancecell.edu
-- 📞 Phone: +1 (555) 123-4567
-- 💬 Live Chat: Available on the platform
-- 📚 Documentation: [docs.grievancecell.edu](https://docs.grievancecell.edu)
+- 📧 Email: mistermanuniq@gmail.com
+- 📞 Phone: +91 63619 26572
 
-## 🙏 Acknowledgments
 
-- React team for the amazing framework
-- Framer Motion for beautiful animations
-- Tailwind CSS for the utility-first approach
-- MongoDB team for the flexible database
-- All contributors and testers
 
----
-
-**Built with ❤️ for academic institutions worldwide**
+**Built with gratitute for academic institutions worldwide**
